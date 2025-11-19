@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+	<test name="Test">
+		<parameter name="UserName" value="Admin" />
+		<parameter name="Password" value="Admin123" />
+		<parameter name="Module" value="Registration Desk" />
+		<classes>
+			<class name="org.openmrs.demo.OpenMrsTestNG_KeywordDriven">
+				<methods>
+					<include name="registration" />
+					<include name="findPatient" />
+					<include name="ActivateVisitsAndAttachments" />
+					<include name="deletePatient" />
+				</methods>
+			</class>
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

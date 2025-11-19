@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+	<test name="Test">
+		<groups>
+			<run>
+				<include name = "SanityTest"/>		
+			</run>
+		</groups>
+		<parameter name="UserName" value="Admin" />
+		<parameter name="Password" value="Admin123" />
+		<classes>
+			<class name="org.openmrs.demo.OpenMrsTestNG_test">
+				<methods>
+					
+				</methods>
+			</class>
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

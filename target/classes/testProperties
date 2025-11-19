@@ -1,0 +1,5 @@
+#Updated By User
+#Tue Nov 04 17:10:41 IST 2025
+patient.id=100HRU
+test.data.excel.file = //src//main//resources//testData//TestData.xlsx
+url=https\://o2.openmrs.org/openmrs/login.htm
